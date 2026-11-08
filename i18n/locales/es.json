@@ -5,9 +5,6 @@
     "error": "Error al cargar las recetas. Por favor, inténtalo de nuevo más tarde.",
     "errorRecipe": "No se pudo cargar la receta. Por favor, inténtalo de nuevo más tarde.",
     "retry": "Reintentar",
-    "viewRecipe": "Ver receta",
-    "exploreMore": "Explora más recetas",
-    "discover": "Descubre {count} recetas increíbles de todo el mundo",
     "noRecipes": "No se encontraron recetas.",
     "submitRecipe": "Enviar una receta",
     "minutes": "min",
@@ -29,13 +26,13 @@
   },
   "submitRecipe": {
     "title": "Envía tu receta",
-    "description": "Comparte tu receta favorita con nuestra comunidad. ¡Esta función estará disponible pronto!",
+    "description": "Comparte una receta tuya. Esta página aún no está lista.",
     "metaDescription": "Envía tu receta favorita para compartir con la comunidad."
   },
   "seo": {
     "home": {
-      "title": "reeeecipe - Descubre recetas increíbles",
-      "description": "Explora una colección de deliciosas recetas de todo el mundo. Encuentra tu próximo plato favorito con nuestra colección curada de recetas."
+      "title": "reeeecipe - Un recetario en tres idiomas",
+      "description": "50 recetas de 21 cocinas, con ingredientes y pasos, en español, inglés y neerlandés."
     },
     "recipeDetail": {
       "title": "{recipeName} - reeeecipe",
@@ -54,7 +51,7 @@
     "about": "Acerca de",
     "privacy": "Privacidad",
     "terms": "Términos",
-    "comingSoon": "Esta página estará disponible pronto. ¡Vuelve más tarde!",
+    "comingSoon": "Esta página aún no está escrita.",
     "accessibility": "Accesibilidad"
   },
   "a11y": {

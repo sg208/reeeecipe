@@ -17,6 +17,8 @@ The output goes to `.output/public`. Every page is prerendered in all three lang
 
 `wrangler.jsonc` points the Worker at `.output/public` and binds it to the `reeeecipe.engg.app` custom domain.
 
+`public/_headers` sets long-lived caching for `/_nuxt/*` and basic security headers; Workers static assets read it from `.output/public`.
+
 ```bash
 pnpm run deploy   # pnpm generate, then wrangler deploy
 ```

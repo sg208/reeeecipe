@@ -1,5 +1,5 @@
 {
-  "name": "nuxt4-nuxti18n",
+  "name": "reeeecipe",
   "version": "1.2.3",
   "license": "MIT",
   "private": true,
@@ -16,8 +16,8 @@
     "fix": "pnpm lint:fix && pnpm format",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,vue,json,css,md}\"",
-    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,vue,json,css,md}\"",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,mjs,vue,json,css,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mjs,vue,json,css,md}\"",
     "type-check": "vue-tsc --noEmit",
     "test": "vitest run",
     "test:ui": "vitest --ui",

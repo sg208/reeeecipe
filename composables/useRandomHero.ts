@@ -28,17 +28,15 @@ export const useRandomHero = (
   const overlayClass = ref<string>(OVERLAY_CLASSES[2]); // Default: bg-black/50
   const isReady = ref<boolean>(false);
 
-  // Selected hero recipe
   const heroRecipe = computed<Recipe | null>(() => {
     if (!recipes.value || recipes.value.length === 0) return null;
     if (!isReady.value) {
-      // Return first recipe during SSR/hydration to avoid mismatch
       return recipes.value[0] ?? null;
     }
     return recipes.value[selectedIndex.value] ?? null;
   });
 
-  // Randomize on client-side mount
+  // Picked on the client so prerendered HTML and hydration agree
   onMounted(() => {
     if (!recipes.value || recipes.value.length === 0) {
       isReady.value = true;
@@ -47,16 +45,11 @@ export const useRandomHero = (
 
     const recipeCount = recipes.value.length;
 
-    // Random recipe selection using array length
-    // Each page visit gets a new random recipe from the available collection
     selectedIndex.value = Math.floor(Math.random() * recipeCount);
 
-    // Random overlay class selection
-    // Uses recipe count to influence randomness - more recipes = more variety
     const overlayIndex = Math.floor(Math.random() * OVERLAY_CLASSES.length);
     overlayClass.value = OVERLAY_CLASSES[overlayIndex] ?? OVERLAY_CLASSES[2];
 
-    // Mark as ready after randomization
     isReady.value = true;
   });
 

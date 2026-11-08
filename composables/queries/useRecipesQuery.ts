@@ -3,7 +3,6 @@ import { computed, type ComputedRef } from 'vue';
 import type { Recipe, RecipesResponse } from '~/types';
 import { createSlug } from '~/utils/slugify';
 
-// Query keys factory
 export const recipeKeys = {
   all: ['recipes'] as const,
   lists: () => [...recipeKeys.all, 'list'] as const,
@@ -12,32 +11,29 @@ export const recipeKeys = {
   detail: (id: number) => [...recipeKeys.details(), id] as const,
 };
 
-// Helper to add slug to recipe
 const addSlugToRecipe = (recipe: Recipe): Recipe => ({
   ...recipe,
   slug: createSlug(recipe.name),
 });
 
-// Fetch all recipes
 export const useRecipesQuery = (): ReturnType<typeof useQuery<Recipe[]>> => {
   return useQuery({
     queryKey: recipeKeys.list(),
     queryFn: async (): Promise<Recipe[]> => {
+      // The API returns 30 by default; limit=0 returns the whole set
       const response = await $fetch<RecipesResponse>(
-        'https://dummyjson.com/recipes'
+        'https://dummyjson.com/recipes?limit=0'
       );
 
       if (!response || !response.recipes || !Array.isArray(response.recipes)) {
         throw new Error('Invalid response from recipes API');
       }
 
-      // Add slug to each recipe
       return response.recipes.map(addSlugToRecipe);
     },
   });
 };
 
-// Fetch single recipe with cache fallback
 export const useRecipeQuery = (
   recipeId: ComputedRef<number> | number
 ): ReturnType<typeof useQuery<Recipe>> => {
@@ -49,7 +45,6 @@ export const useRecipeQuery = (
   return useQuery({
     queryKey: computed(() => recipeKeys.detail(id.value)),
     queryFn: async (): Promise<Recipe> => {
-      // First, try to get from cache (recipes list)
       const cachedRecipes = queryClient.getQueryData<Recipe[]>(
         recipeKeys.list()
       );
@@ -61,7 +56,6 @@ export const useRecipeQuery = (
         }
       }
 
-      // Fallback to API if not in cache or cache expired
       const response = await $fetch<Recipe>(
         `https://dummyjson.com/recipes/${id.value}`
       );

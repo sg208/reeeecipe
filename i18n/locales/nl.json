@@ -5,9 +5,6 @@
     "error": "Kan recepten niet laden. Probeer het later opnieuw.",
     "errorRecipe": "Kan recept niet laden. Probeer het later opnieuw.",
     "retry": "Opnieuw proberen",
-    "viewRecipe": "Bekijk recept",
-    "exploreMore": "Ontdek meer recepten",
-    "discover": "Ontdek {count} geweldige recepten van over de hele wereld",
     "noRecipes": "Geen recepten gevonden.",
     "submitRecipe": "Recept insturen",
     "minutes": "min",
@@ -29,13 +26,13 @@
   },
   "submitRecipe": {
     "title": "Stuur je recept in",
-    "description": "Deel je favoriete recept met de rest van de keuken. Deze functie komt binnenkort.",
+    "description": "Deel een eigen recept. Deze pagina is nog niet klaar.",
     "metaDescription": "Stuur je favoriete recept in en deel het met anderen."
   },
   "seo": {
     "home": {
-      "title": "reeeecipe - Ontdek geweldige recepten",
-      "description": "Verken een verzameling heerlijke recepten van over de hele wereld. Vind uw volgende favoriete gerecht met onze samengestelde receptenverzameling."
+      "title": "reeeecipe - Een receptenindex in drie talen",
+      "description": "50 recepten uit 21 keukens, met ingrediënten en stappen, in het Nederlands, Engels en Spaans."
     },
     "recipeDetail": {
       "title": "{recipeName} - reeeecipe",
@@ -54,7 +51,7 @@
     "about": "Over",
     "privacy": "Privacy",
     "terms": "Voorwaarden",
-    "comingSoon": "Deze pagina komt binnenkort beschikbaar. Kom later terug!",
+    "comingSoon": "Deze pagina is nog niet geschreven.",
     "accessibility": "Toegankelijkheid"
   },
   "a11y": {
