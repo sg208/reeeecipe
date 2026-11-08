@@ -47,9 +47,7 @@ export default defineNuxtConfig({
   },
 
   image: {
-    // Provider for image optimization - IPX handles both local and remote images by default
-    // Sharp is installed and working (verified via node require test)
-    // The warning about sharp binaries is a false positive from @nuxt/image v1.11.0
+    // Remote recipe photos are served as-is; no domains are configured for ipx
     provider: 'ipx',
     // Quality settings
     quality: 80,
@@ -102,9 +100,7 @@ export default defineNuxtConfig({
   // Nitro configuration for static generation
   nitro: {
     prerender: {
-      // Generate HTML files for all routes with full SSR pre-rendering
       crawlLinks: true,
-      // Explicitly list routes to pre-render
       routes: [
         '/',
         '/es',

@@ -1,17 +1,24 @@
-import withNuxt from './.nuxt/eslint.config.mjs'
+import withNuxt from './.nuxt/eslint.config.mjs';
 
 export default withNuxt({
   rules: {
     '@typescript-eslint/no-explicit-any': 'error',
     '@typescript-eslint/explicit-function-return-type': 'warn',
-    '@typescript-eslint/no-unused-vars': [
-      'error',
-      { argsIgnorePattern: '^_' },
-    ],
+    '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
     'vue/multi-word-component-names': [
       'error',
       {
-        ignores: ['index', 'default', 'Error', 'NotFound', 'about', 'privacy', 'terms', 'accessibility', '[id]'],
+        ignores: [
+          'index',
+          'default',
+          'Error',
+          'NotFound',
+          'about',
+          'privacy',
+          'terms',
+          'accessibility',
+          '[id]',
+        ],
       },
     ],
     'vue/component-api-style': ['error', ['script-setup']],
@@ -19,5 +26,4 @@ export default withNuxt({
     // Prettier writes <input />; this rule would reject it
     'vue/html-self-closing': 'off',
   },
-})
-
+});

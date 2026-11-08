@@ -56,6 +56,8 @@ pnpm test
 
 There is no CI in this repo yet, so run the tests yourself before you push.
 
+`docs/AppButton.md` documents the shared button.
+
 ## Project layout
 
 - `pages/`: the home page, the about, accessibility, privacy and terms pages, the placeholder submit-recipe page, and `recipes/[id]/[slug].vue` for recipe details

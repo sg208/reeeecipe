@@ -5,9 +5,6 @@
     "error": "Failed to load recipes. Please try again later.",
     "errorRecipe": "Failed to load recipe. Please try again later.",
     "retry": "Retry",
-    "viewRecipe": "View recipe",
-    "exploreMore": "Explore more recipes",
-    "discover": "Discover {count} amazing recipes from around the world",
     "noRecipes": "No recipes found.",
     "submitRecipe": "Submit a recipe",
     "minutes": "min",
@@ -29,13 +26,13 @@
   },
   "submitRecipe": {
     "title": "Submit your recipe",
-    "description": "Share your favorite recipe with our community. This feature is coming soon!",
+    "description": "Share a recipe of your own. This page is not ready yet.",
     "metaDescription": "Submit your favorite recipe to share with the community."
   },
   "seo": {
     "home": {
-      "title": "reeeecipe - Discover Amazing Recipes",
-      "description": "Explore a collection of delicious recipes from around the world. Find your next favorite dish with our curated recipe collection."
+      "title": "reeeecipe - A recipe index in three languages",
+      "description": "50 recipes from 21 cuisines, with ingredients and steps, in English, Spanish and Dutch."
     },
     "recipeDetail": {
       "title": "{recipeName} - reeeecipe",
@@ -54,7 +51,7 @@
     "about": "About",
     "privacy": "Privacy",
     "terms": "Terms",
-    "comingSoon": "This page is coming soon. Check back later!",
+    "comingSoon": "This page is not written yet.",
     "accessibility": "Accessibility"
   },
   "a11y": {
