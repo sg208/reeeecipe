@@ -1,6 +1,6 @@
 {
   "name": "reeeecipe",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -16,8 +16,8 @@
     "fix": "pnpm lint:fix && pnpm format",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,mjs,vue,json,css,md}\"",
-    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mjs,vue,json,css,md}\"",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,mjs,vue,json,css,md}\" --ignore-path .gitignore --ignore-path .git/info/exclude",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mjs,vue,json,css,md}\" --ignore-path .gitignore --ignore-path .git/info/exclude",
     "type-check": "vue-tsc --noEmit",
     "test": "vitest run",
     "test:ui": "vitest --ui",
